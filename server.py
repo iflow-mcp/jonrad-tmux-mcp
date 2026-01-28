@@ -4,7 +4,7 @@ import logging
 import os
 
 # Create an MCP server
-mcp = FastMCP("tmux", settings={"log_level": "DEBUG"})
+mcp = FastMCP("tmux")
 
 # FastMCP sets its own logging, which we may want to override
 log_file = os.getenv("LOG_FILE")

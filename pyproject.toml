@@ -1,5 +1,5 @@
 [project]
-name = "tmux-mcp"
+name = "iflow-mcp_jonrad_tmux-mcp"
 version = "0.1.0"
 description = "MCP server implementation for tmux"
 dependencies = [
